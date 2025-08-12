@@ -1,0 +1,14 @@
+A:\Eraa soft\codes\taskQuiz\bin\Debug\net9.0\taskQuiz.exe
+A:\Eraa soft\codes\taskQuiz\bin\Debug\net9.0\taskQuiz.deps.json
+A:\Eraa soft\codes\taskQuiz\bin\Debug\net9.0\taskQuiz.runtimeconfig.json
+A:\Eraa soft\codes\taskQuiz\bin\Debug\net9.0\taskQuiz.dll
+A:\Eraa soft\codes\taskQuiz\bin\Debug\net9.0\taskQuiz.pdb
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.GeneratedMSBuildEditorConfig.editorconfig
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.AssemblyInfoInputs.cache
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.AssemblyInfo.cs
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.csproj.CoreCompileInputs.cache
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.dll
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\refint\taskQuiz.dll
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.pdb
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\taskQuiz.genruntimeconfig.cache
+A:\Eraa soft\codes\taskQuiz\obj\Debug\net9.0\ref\taskQuiz.dll

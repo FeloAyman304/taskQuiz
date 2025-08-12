@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\Eraa soft\\codes\\taskQuiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|a:\\eraa soft\\codes\\taskquiz\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|solutionrelative:exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|a:\\eraa soft\\codes\\taskquiz\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|solutionrelative:question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|a:\\eraa soft\\codes\\taskquiz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|a:\\eraa soft\\codes\\taskquiz\\questionlistcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD1C56A-BC2D-4755-ADFA-9F41BCF8E568}|taskQuiz.csproj|solutionrelative:questionlistcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "A:\\Eraa soft\\codes\\taskQuiz\\Exam.cs",
+              "RelativeDocumentMoniker": "Exam.cs",
+              "ToolTip": "A:\\Eraa soft\\codes\\taskQuiz\\Exam.cs*",
+              "RelativeToolTip": "Exam.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:30:05.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuestionListcs.cs",
+              "DocumentMoniker": "A:\\Eraa soft\\codes\\taskQuiz\\QuestionListcs.cs",
+              "RelativeDocumentMoniker": "QuestionListcs.cs",
+              "ToolTip": "A:\\Eraa soft\\codes\\taskQuiz\\QuestionListcs.cs",
+              "RelativeToolTip": "QuestionListcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:29:42.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Question.cs",
+              "DocumentMoniker": "A:\\Eraa soft\\codes\\taskQuiz\\Question.cs",
+              "RelativeDocumentMoniker": "Question.cs",
+              "ToolTip": "A:\\Eraa soft\\codes\\taskQuiz\\Question.cs*",
+              "RelativeToolTip": "Question.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:29:18.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\Eraa soft\\codes\\taskQuiz\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "A:\\Eraa soft\\codes\\taskQuiz\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:28:45.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
